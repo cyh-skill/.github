@@ -28,6 +28,8 @@ is a single repo: a `SKILL.md` plus the scripts it needs, no runtime lock-in.
 | Skill | What it does · 做什么 | Stack |
 |:--|:--|:--|
 | [**field-graph**](https://github.com/cyh-skill/osint-field-graph)<br><sub>`osint-field-graph`</sub> | Find the *real* core people of any field by mapping its **endorsement graph** (following-BFS + cross-source ranking) — not by follower count.<br>用背书图谱(关注 BFS + 跨源排名)找出某领域**真正的核心人物**,而非按粉丝数排名。 | Shell · GitHub / OpenAlex |
+| [**browser-skill**](https://github.com/cyh-skill/browser-skill)<br><sub>`browser-skill`</sub> | Drive your **real logged-in browser** — login-gated scraping, page interaction, multi-session isolation, humanized input, network interception, structured site adapters.<br>直连你**已登录的真实浏览器**:登录后抓取、页面交互、多会话隔离、拟人输入、网络拦截、结构化站点适配器。 | Node · CDP / Extension |
+
 
 > 🚧 More skills on the way. · 更多技能陆续加入。
 
