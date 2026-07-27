@@ -29,6 +29,7 @@ is a single repo: a `SKILL.md` plus the scripts it needs, no runtime lock-in.
 |:--|:--|:--|
 | [**cyh-field-graph**](https://github.com/cyh-skill/osint-field-graph)<br><sub>`osint-field-graph`</sub> | Find the *real* core people of any field by mapping its **endorsement graph** (following-BFS + cross-source ranking) — not by follower count.<br>用背书图谱(关注 BFS + 跨源排名)找出某领域**真正的核心人物**,而非按粉丝数排名。 | Shell · GitHub / OpenAlex |
 | [**cyh-browser-skill**](https://github.com/cyh-skill/browser-skill)<br><sub>`browser-skill`</sub> | Drive your **real logged-in browser** — login-gated scraping, page interaction, multi-session isolation, humanized input, network interception, structured site adapters.<br>直连你**已登录的真实浏览器**:登录后抓取、页面交互、多会话隔离、拟人输入、网络拦截、结构化站点适配器。 | Node · CDP / Extension |
+| [**cyh-artifact-share**](https://github.com/cyh-skill/artifact-share)<br><sub>`artifact-share`</sub> | Deploy a Claude **HTML artifact** to *your own* Cloudflare Pages and get a shareable permanent link — one project, one slug per page, redeploy to update in place.<br>把 Claude 生成的 **HTML 页面 / artifact** 部署到**你自己的** Cloudflare Pages,拿到可分享的永久链接:一个项目、每页一个 slug,重发同 slug 原地更新。 | Shell · Cloudflare Pages / Wrangler |
 
 
 > 🚧 More skills on the way. · 更多技能陆续加入。
