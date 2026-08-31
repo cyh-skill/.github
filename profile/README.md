@@ -1,8 +1,8 @@
-<h1 align="center">cyh · Claude Agent Skills</h1>
+<h1 align="center">cyh · Agent Skills & Tools</h1>
 
 <p align="center">
-  <b>Well-crafted, single-purpose skills for Claude Code / agents.</b><br>
-  为 Claude Code / Agent 打造的、专注而精炼的技能集。
+  <b>Well-crafted, single-purpose skills and tools for Codex / Claude Code agents.</b><br>
+  为 Codex、Claude Code 与 Agent 打造的专注技能与工具集。
 </p>
 
 <p align="center">
@@ -16,10 +16,11 @@
 ### What is this? · 这是什么
 
 A collection of **Agent Skills** — small, self-contained capabilities you drop into
-Claude Code (`~/.claude/skills/`) to teach it one specific, repeatable job. Each skill
-is a single repo: a `SKILL.md` plus the scripts it needs, no runtime lock-in.
+Codex (`~/.agents/skills/`) or Claude Code (`~/.claude/skills/`) to teach it one
+specific, repeatable job. Each skill is a single repo: a `SKILL.md` plus the scripts
+it needs, no runtime lock-in.
 
-一组 **Agent Skills**:每个都是可直接放进 Claude Code(`~/.claude/skills/`)、自包含的小能力,教会 Claude 干一件具体且可复用的事。一个 skill = 一个仓库,只有 `SKILL.md` + 所需脚本,不绑定任何运行时。
+一组 **Agent Skills**：每个都是可直接放进 Codex（`~/.agents/skills/`）或 Claude Code（`~/.claude/skills/`）的自包含小能力，教会 Agent 完成一件具体且可复用的事。一个 skill = 一个仓库，只有 `SKILL.md` + 所需脚本，不绑定任何运行时。
 
 ---
 
@@ -36,16 +37,27 @@ is a single repo: a `SKILL.md` plus the scripts it needs, no runtime lock-in.
 
 ---
 
+### Tools · 工具
+
+| Tool | What it does · 做什么 | Stack |
+|:--|:--|:--|
+| [**Skill Manager**](https://github.com/cyh-skill/skill-manager)<br><sub>`skill-manager`</sub> | Native macOS manager for GitHub-backed Codex and Claude Code skills. Keep one central checkout, switch each skill between managed-direct and Lazy cold-library modes, migrate existing installs, and update repositories in the background.<br>原生 macOS Skill 管理器：以 GitHub 中央工作副本为唯一来源，在托管直装与 Lazy 冷库之间切换，迁移现有安装，并在后台更新仓库。 | SwiftUI · SwiftPM · GitHub CLI |
+
+---
+
 ### Use a skill · 如何使用
 
 ```bash
-# Clone a skill into Claude Code's skills dir — folder name = the SKILL.md `name`
+# Codex — folder name = the SKILL.md `name`
+git clone https://github.com/cyh-skill/osint-field-graph ~/.agents/skills/cyh-field-graph
+
+# Claude Code
 git clone https://github.com/cyh-skill/osint-field-graph ~/.claude/skills/cyh-field-graph
 ```
 
-Then just ask Claude Code in natural language; it auto-loads the matching skill when your request fits.
+Then ask Codex or Claude Code in natural language; it auto-loads the matching skill when your request fits.
 
-之后用自然语言向 Claude Code 提问即可 —— 命中时会自动加载对应 skill。
+之后用自然语言向 Codex 或 Claude Code 提问即可——命中时会自动加载对应 skill。
 
 ---
 
