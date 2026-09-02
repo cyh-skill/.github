@@ -32,7 +32,7 @@ optional Claude plugin metadata, and the scripts it needs.
 | [**cyh-field-graph**](https://github.com/cyh-skill/field-graph)<br><sub>`cyh-field-graph`</sub> | Find the *real* core people of any field by mapping its **endorsement graph** (following-BFS + cross-source ranking) — not by follower count.<br>用背书图谱(关注 BFS + 跨源排名)找出某领域**真正的核心人物**,而非按粉丝数排名。 | Shell · GitHub / OpenAlex |
 | [**cyh-browser-skill**](https://github.com/cyh-skill/browser-skill)<br><sub>`cyh-browser-skill`</sub> | Drive your **real logged-in browser** through an Agent Window, safe tab borrowing, semantic observation, and an Extension/CDP sidecar.<br>通过 Agent Window、安全标签借还、语义观察与 Extension/CDP 侧车，操作你**已登录的真实浏览器**。 | Rust · CDP / Extension |
 | [**cyh-artifact-share**](https://github.com/cyh-skill/artifact-share)<br><sub>`cyh-artifact-share`</sub> | Deploy an agent-created **HTML artifact** to *your own* Cloudflare Pages and get a reusable shareable link — one project, one slug per page, redeploy to update in place.<br>把 Agent 生成的 **HTML 页面 / artifact** 部署到**你自己的** Cloudflare Pages，拿到可复用的分享链接：一个项目、每页一个 slug，重发同 slug 原地更新。 | Shell · Cloudflare Pages / Wrangler |
-| [**cyh-flow**](https://github.com/cyh-skill/cyh-flow)<br><sub>`cyh-flow` · private</sub> | Run Codex-first, Claude Code-compatible software-delivery workflows for planning, building, unattended convergence, read-only review, repairs, and persistent task pools — with strict authorization boundaries and host-aware orchestration.<br>以 Codex 为优先宿主，同时为 Claude Code 提供兼容入口，统一规划、实现、无人值守收敛、只读审查、修复与持久任务池；各宿主按自身可用的任务与 Agent 能力编排，并严格保留提交、推送、PR 和部署的授权边界。 | Markdown · Codex / Claude Code · Multi-Agent |
+| [**cyh-flow**](https://github.com/cyh-skill/cyh-flow)<br><sub>`cyh-flow`</sub> | Run Codex-first, Claude Code-compatible software-delivery workflows for planning, building, unattended convergence, read-only review, repairs, and persistent task pools — with strict authorization boundaries and host-aware orchestration.<br>以 Codex 为优先宿主，同时为 Claude Code 提供兼容入口，统一规划、实现、无人值守收敛、只读审查、修复与持久任务池；各宿主按自身可用的任务与 Agent 能力编排，并严格保留提交、推送、PR 和部署的授权边界。 | Markdown · Codex / Claude Code · Multi-Agent |
 
 
 > 🚧 More skills on the way. · 更多技能陆续加入。
@@ -43,7 +43,7 @@ optional Claude plugin metadata, and the scripts it needs.
 
 | Tool | What it does · 做什么 | Stack |
 |:--|:--|:--|
-| [**Skill Manager**](https://github.com/cyh-skill/skill-manager)<br><sub>`skill-manager` · private</sub> | Native macOS manager for GitHub-backed Codex and Claude Code skills. Keep one central checkout, switch each skill between managed-direct and Lazy cold-library modes, migrate existing installs, and update repositories in the background.<br>原生 macOS Skill 管理器：以 GitHub 中央工作副本为唯一来源，同时管理 Codex 与 Claude Code，在托管直装与 Lazy 冷库之间切换、迁移现有安装并在后台更新仓库。 | SwiftUI · SwiftPM · GitHub CLI |
+| [**Skill Manager**](https://github.com/cyh-skill/skill-manager)<br><sub>`skill-manager`</sub> | Native macOS manager for GitHub-backed Codex and Claude Code skills. Keep one central checkout, switch each skill between managed-direct and Lazy cold-library modes, migrate existing installs, and update repositories in the background.<br>原生 macOS Skill 管理器：以 GitHub 中央工作副本为唯一来源，同时管理 Codex 与 Claude Code，在托管直装与 Lazy 冷库之间切换、迁移现有安装并在后台更新仓库。 | SwiftUI · SwiftPM · GitHub CLI |
 
 ---
 
