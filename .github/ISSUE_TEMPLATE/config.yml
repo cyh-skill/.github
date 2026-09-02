@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security policy
+    url: https://github.com/cyh-skill/.github/security/policy
+    about: 安全问题请先阅读组织级 Security Policy，不要公开敏感细节。

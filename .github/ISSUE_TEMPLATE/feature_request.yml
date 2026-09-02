@@ -1,0 +1,25 @@
+name: Feature request
+description: 提议一个有明确使用场景的改进
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: use_case
+    attributes:
+      label: 使用场景
+      description: 谁在什么情况下需要这个能力，目前为什么无法完成？
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期望结果
+      description: 描述可观察的结果和验收方式，不必预先限定实现。
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: 边界与兼容性
+      description: 说明权限、隐私、平台或向后兼容约束。

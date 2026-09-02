@@ -1,5 +1,5 @@
 name: Validate Codex Skill
-description: Run OpenAI's pinned quick validator against a checked-out Skill directory
+description: Run OpenAI's pinned quick validator on a Linux GitHub-hosted runner
 
 inputs:
   path:
@@ -10,6 +10,11 @@ inputs:
 runs:
   using: composite
   steps:
+    - name: Set up pinned Python
+      uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+      with:
+        python-version: "3.14"
+
     - name: Prepare isolated validator
       shell: bash
       env:
@@ -21,18 +26,29 @@ runs:
         validator_dir="${RUNNER_TEMP}/cyh-skill-validator"
         validator_file="${validator_dir}/quick_validate.py"
         venv_dir="${validator_dir}/venv"
+        requirements_file="${validator_dir}/requirements.txt"
+
+        if [ "${RUNNER_OS}" != "Linux" ]; then
+          echo "This action currently supports Linux runners only." >&2
+          exit 1
+        fi
 
         mkdir -p "$validator_dir"
         curl --fail --location --silent --show-error \
           "https://raw.githubusercontent.com/openai/skills/${validator_ref}/skills/.system/skill-creator/scripts/quick_validate.py" \
           --output "$validator_file"
-        printf '%s  %s\n' "$validator_sha256" "$validator_file" | shasum -a 256 --check
+        printf '%s  %s\n' "$validator_sha256" "$validator_file" | sha256sum --check
 
         python3 -m venv "$venv_dir"
+        printf '%s\n' \
+          "PyYAML==6.0.3 --hash=sha256:c458b6d084f9b935061bc36216e8a69a7e293a2f1e68bf956dcd9e6cbcd143f5" \
+          > "$requirements_file"
         "$venv_dir/bin/python" -m pip install \
           --disable-pip-version-check \
           --no-input \
-          "PyYAML==6.0.3"
+          --only-binary=:all: \
+          --require-hashes \
+          --requirement "$requirements_file"
 
         skill_path="$SKILL_PATH_INPUT"
         case "$skill_path" in

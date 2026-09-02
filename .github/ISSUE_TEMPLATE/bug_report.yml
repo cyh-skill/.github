@@ -1,0 +1,35 @@
+name: Bug report
+description: 报告可复现的错误或回归
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: 请勿在 Issue 中粘贴 Token、Cookie、私有页面内容或安全漏洞细节；安全问题请遵循仓库 Security Policy。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 问题
+      description: 发生了什么，预期行为是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 复现步骤
+      description: 请给出最小、稳定的复现路径。
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境
+      description: 包含仓库 commit、操作系统、工具版本及相关配置名称；不要填写凭据值。
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏证据
+      description: 可附日志或截图，但请先移除账号、Token、Cookie 和私人数据。
