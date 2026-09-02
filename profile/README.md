@@ -8,7 +8,7 @@
 <p align="center">
   <img alt="OpenAI Codex Skills" src="https://img.shields.io/badge/OpenAI%20Codex-Skills-111111?style=flat-square">
   <img alt="Claude Code compatible" src="https://img.shields.io/badge/Claude%20Code-compatible-6C4FF6?style=flat-square">
-  <img alt="Licenses per repository" src="https://img.shields.io/badge/License-per%20repository-3fb950?style=flat-square">
+  <a href="https://github.com/cyh-skill/.github/blob/main/LICENSE"><img alt="MIT License" src="https://img.shields.io/badge/License-MIT-3fb950?style=flat-square"></a>
   <img alt="Scoped agent tooling" src="https://img.shields.io/badge/Agent%20tooling-scoped-8b949e?style=flat-square">
 </p>
 
@@ -63,4 +63,4 @@ Then follow each skill's invocation policy. CYH Flow is explicit-only: use `$cyh
 
 ---
 
-<p align="center"><sub>Scoped agent tooling · 按任务边界使用 &nbsp;·&nbsp; License per repository &nbsp;·&nbsp; <a href="https://github.com/cyh-skill">github.com/cyh-skill</a></sub></p>
+<p align="center"><sub>Scoped agent tooling · 按任务边界使用 &nbsp;·&nbsp; <a href="https://github.com/cyh-skill/.github/blob/main/LICENSE">MIT License</a> &nbsp;·&nbsp; <a href="https://github.com/cyh-skill">github.com/cyh-skill</a></sub></p>
