@@ -7,7 +7,7 @@
 
 <p align="center">
   <img alt="Claude Code Skills" src="https://img.shields.io/badge/Claude%20Code-Skills-6C4FF6?style=flat-square">
-  <img alt="License MIT" src="https://img.shields.io/badge/License-MIT-3fb950?style=flat-square">
+  <img alt="Licenses per repository" src="https://img.shields.io/badge/License-per%20repository-3fb950?style=flat-square">
   <img alt="Public data only" src="https://img.shields.io/badge/Public%20data-only-8b949e?style=flat-square">
 </p>
 
@@ -28,10 +28,10 @@ it needs, no runtime lock-in.
 
 | Skill | What it does · 做什么 | Stack |
 |:--|:--|:--|
-| [**cyh-field-graph**](https://github.com/cyh-skill/osint-field-graph)<br><sub>`osint-field-graph`</sub> | Find the *real* core people of any field by mapping its **endorsement graph** (following-BFS + cross-source ranking) — not by follower count.<br>用背书图谱(关注 BFS + 跨源排名)找出某领域**真正的核心人物**,而非按粉丝数排名。 | Shell · GitHub / OpenAlex |
+| [**cyh-field-graph**](https://github.com/cyh-skill/field-graph)<br><sub>`cyh-field-graph`</sub> | Find the *real* core people of any field by mapping its **endorsement graph** (following-BFS + cross-source ranking) — not by follower count.<br>用背书图谱(关注 BFS + 跨源排名)找出某领域**真正的核心人物**,而非按粉丝数排名。 | Shell · GitHub / OpenAlex |
 | [**cyh-browser-skill**](https://github.com/cyh-skill/browser-skill)<br><sub>`browser-skill`</sub> | Drive your **real logged-in browser** — login-gated scraping, page interaction, multi-session isolation, humanized input, network interception, structured site adapters.<br>直连你**已登录的真实浏览器**:登录后抓取、页面交互、多会话隔离、拟人输入、网络拦截、结构化站点适配器。 | Node · CDP / Extension |
 | [**cyh-artifact-share**](https://github.com/cyh-skill/artifact-share)<br><sub>`artifact-share`</sub> | Deploy a Claude **HTML artifact** to *your own* Cloudflare Pages and get a shareable permanent link — one project, one slug per page, redeploy to update in place.<br>把 Claude 生成的 **HTML 页面 / artifact** 部署到**你自己的** Cloudflare Pages,拿到可分享的永久链接:一个项目、每页一个 slug,重发同 slug 原地更新。 | Shell · Cloudflare Pages / Wrangler |
-| [**cyh-flow**](https://github.com/cyh-skill/cyh-flow)<br><sub>`flow` · private</sub> | Run explicit Codex software-delivery workflows for planning, building, unattended convergence, read-only review, repairs, and persistent task pools — with strict authorization boundaries.<br>用显式 `$flow` 统一规划、实现、无人值守收敛、只读审查、修复与持久任务池，并严格保留提交、推送、PR 和部署的授权边界。 | Markdown · Codex · Multi-Agent |
+| [**cyh-flow**](https://github.com/cyh-skill/cyh-flow)<br><sub>`cyh-flow` · private</sub> | Run explicit Codex software-delivery workflows for planning, building, unattended convergence, read-only review, repairs, and persistent task pools — with strict authorization boundaries.<br>用显式 `$cyh-flow` 统一规划、实现、无人值守收敛、只读审查、修复与持久任务池，并严格保留提交、推送、PR 和部署的授权边界。 | Markdown · Codex · Multi-Agent |
 
 
 > 🚧 More skills on the way. · 更多技能陆续加入。
@@ -50,16 +50,16 @@ it needs, no runtime lock-in.
 
 ```bash
 # Codex — folder name = the SKILL.md `name`
-git clone https://github.com/cyh-skill/osint-field-graph ~/.agents/skills/cyh-field-graph
+git clone https://github.com/cyh-skill/field-graph ~/.agents/skills/cyh-field-graph
 
 # Claude Code
-git clone https://github.com/cyh-skill/osint-field-graph ~/.claude/skills/cyh-field-graph
+git clone https://github.com/cyh-skill/field-graph ~/.claude/skills/cyh-field-graph
 ```
 
-Then follow each skill's invocation policy. CYH Flow loads only when you explicitly use `$flow ...` or select it from the skill picker.
+Then follow each skill's invocation policy. CYH Flow loads only when you explicitly use `$cyh-flow ...` or select it from the skill picker.
 
-之后按各 Skill 的调用策略使用；CYH Flow 仅在显式输入 `$flow ...` 或从 Skill 选择器中主动选择时加载。
+之后按各 Skill 的调用策略使用；CYH Flow 仅在显式输入 `$cyh-flow ...` 或从 Skill 选择器中主动选择时加载。
 
 ---
 
-<p align="center"><sub>Public data only · 仅使用公开数据 &nbsp;·&nbsp; MIT Licensed &nbsp;·&nbsp; <a href="https://github.com/cyh-skill">github.com/cyh-skill</a></sub></p>
+<p align="center"><sub>Public data only · 仅使用公开数据 &nbsp;·&nbsp; License per repository &nbsp;·&nbsp; <a href="https://github.com/cyh-skill">github.com/cyh-skill</a></sub></p>

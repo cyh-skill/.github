@@ -1,0 +1,42 @@
+name: Validate Codex Skill
+description: Run OpenAI's pinned quick validator against a checked-out Skill directory
+
+inputs:
+  path:
+    description: Skill directory, relative to the caller workspace or absolute
+    required: false
+    default: "."
+
+runs:
+  using: composite
+  steps:
+    - name: Prepare isolated validator
+      shell: bash
+      env:
+        SKILL_PATH_INPUT: ${{ inputs.path }}
+      run: |
+        set -euo pipefail
+        validator_ref="49f948faa9258a0c61caceaf225e179651397431"
+        validator_sha256="6cc9dc3199c935916cf6f73fcbbbb0e3bb1b58c8f5109fefa499978908164f51"
+        validator_dir="${RUNNER_TEMP}/cyh-skill-validator"
+        validator_file="${validator_dir}/quick_validate.py"
+        venv_dir="${validator_dir}/venv"
+
+        mkdir -p "$validator_dir"
+        curl --fail --location --silent --show-error \
+          "https://raw.githubusercontent.com/openai/skills/${validator_ref}/skills/.system/skill-creator/scripts/quick_validate.py" \
+          --output "$validator_file"
+        printf '%s  %s\n' "$validator_sha256" "$validator_file" | shasum -a 256 --check
+
+        python3 -m venv "$venv_dir"
+        "$venv_dir/bin/python" -m pip install \
+          --disable-pip-version-check \
+          --no-input \
+          "PyYAML==6.0.3"
+
+        skill_path="$SKILL_PATH_INPUT"
+        case "$skill_path" in
+          /*) ;;
+          *) skill_path="${GITHUB_WORKSPACE}/${skill_path}" ;;
+        esac
+        "$venv_dir/bin/python" "$validator_file" "$skill_path"
